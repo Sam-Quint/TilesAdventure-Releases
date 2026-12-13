@@ -4,9 +4,21 @@ Jeu solo PC en pixel art : tu poses des plateformes, tu déplaces ton héros et 
 
 ## Télécharger
 
-Va dans l'onglet **Releases** (à droite) et télécharge `TilesAdventure.exe` dans la dernière version. Windows uniquement.
+Va dans l'onglet **Releases** (à droite) et télécharge le fichier de ton système dans la dernière version. Aucune installation.
 
-Aucune installation : double-clique sur le fichier. Windows peut afficher un avertissement SmartScreen (« Informations complémentaires » puis « Exécuter quand même ») car le jeu n'est pas signé.
+### Windows
+
+Télécharge `TilesAdventure.exe` et double-clique dessus. Windows peut afficher un avertissement SmartScreen (« Informations complémentaires » puis « Exécuter quand même ») car le jeu n'est pas signé.
+
+### Linux (64 bits)
+
+Télécharge `TilesAdventure-linux-x86_64.tar.gz`, puis dans un terminal :
+
+```
+tar -xzf TilesAdventure-linux-x86_64.tar.gz
+chmod +x TilesAdventure.x86_64
+./TilesAdventure.x86_64
+```
 
 ## Contrôles
 
