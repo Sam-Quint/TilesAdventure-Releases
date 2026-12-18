@@ -22,8 +22,9 @@ chmod +x TilesAdventure.x86_64
 
 ## Contrôles
 
-- Souris : poser une carte sur un emplacement surligné.
-- Flèches : déplacer le héros (3 pas par tour).
+- Clic gauche : choisir une carte puis la poser sur un emplacement surligné.
+- Clic droit sur une plateforme : déplacer le héros (3 pas par tour). Clic droit sur une carte de la main : la mettre en réserve.
+- Z / Q / S / D (W / A / S / D sur clavier QWERTY) : déplacer la caméra, à tout moment. Les touches se changent dans Paramètres.
 - F11 : plein écran.
 
 Jeu en cours de développement : les retours sont les bienvenus.
